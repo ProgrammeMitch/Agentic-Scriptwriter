@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agentic Narrator - Ingestion Pipeline</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h2>Raw Footage Ingestion</h2>
+
+        <div class="api-config">
+            <label for="openai-key">OpenAI API Key (Whisper):</label>
+            <input type="password" id="openai-key" placeholder="sk-..." autocomplete="off">
+        </div>
+
+        <div id="dropzone" class="dropzone">
+            <p>Drag and drop multiple video files here</p>
+        </div>
+
+        <div class="queue-section">
+            <h3>Queued Batches</h3>
+            <ul id="file-queue"></ul>
+        </div>
+
+        <button id="start-btn" disabled>Start Extraction Pipeline</button>
+
+        <div class="log-section">
+            <h3>System Logs (Test Output)</h3>
+            <div id="system-logs"></div>
+        </div>
+
+        <div class="storyboard-section">
+            <h3>Generated YouTube Script</h3>
+            <div id="storyboard-output" class="markdown-body"></div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
